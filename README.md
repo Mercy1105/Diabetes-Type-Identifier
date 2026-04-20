@@ -1,0 +1,1 @@
+This project uses machine learning to analyze patient data like glucose, blood pressure, insulin, BMI, age, and family history. Algorithms such as Decision Trees, SVM, and Neural Networks classify and predict the most likely type of diabetes.
