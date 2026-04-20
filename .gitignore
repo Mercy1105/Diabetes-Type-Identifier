@@ -1,0 +1,14 @@
+# Environments
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Local files
+synthetic_ehr_data.csv
+training_log.txt
+
+# Artifacts & System files
+.gemini/
+.DS_Store
+Thumbs.db
